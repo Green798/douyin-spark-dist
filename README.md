@@ -18,6 +18,8 @@
 
 软件不读你日常浏览器的 Cookie，不经过任何服务器，不在云端存你的账号。
 
+**1.1.0 起支持多账号**：一个软件挂多个抖音号，每个号一份独立登录态、一份好友名单、一个运行时间、一套文案，后台按各自时间排队跑。
+
 ## 更新
 
 程序启动时会先读官网 `http://8.134.108.189/api/latest`（官网不通再回落本仓库 Releases），界面上出现提示条即可一键跳到**官网下载**；侧栏版本号右边的「检查更新」可以手动查一次。
@@ -42,10 +44,10 @@
 官网接口 `http://8.134.108.189/api/latest` 和这里的 Release 都公布了安装包的 SHA-256，下载后自己算一遍对一下：
 
 ```powershell
-Get-FileHash .\DouyinSpark_Setup_v1.0.14.exe -Algorithm SHA256
+Get-FileHash .\DouyinSpark_Setup_v1.1.0.exe -Algorithm SHA256
 ```
 
-（v1.0.14 的 SHA-256：`b92d3fb5bb735eca58c1bf738a6001b6c84a565aa582697c8957dcc6d87eb8e9`）
+（v1.1.0 的 SHA-256：`C3E4FB5E4733FCD417A218D6CB607F4A0F3A2505452532F3FEE08EFA5E0C3B8E`）
 
 哈希对不上，说明包被人改过，别装。
 
