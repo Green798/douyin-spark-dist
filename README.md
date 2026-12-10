@@ -4,7 +4,9 @@
 
 ## 下载
 
-到 [Releases](https://github.com/Green798/douyin-spark-dist/releases/latest) 下最新的 `DouyinSpark_Setup_v*.exe`，双击安装即可。
+**首选官网**：<http://8.134.108.189/> —— 国内直连，速度比 GitHub 快，也是程序「检查更新」默认读的更新源。
+
+备用渠道：[Releases](https://github.com/Green798/douyin-spark-dist/releases/latest) 下最新的 `DouyinSpark_Setup_v*.exe`，两边是同一个包（SHA-256 一致）。
 
 - Windows 10/11 x64
 - 安装到 `%LOCALAPPDATA%\DouyinSpark`，不需要管理员权限
@@ -18,7 +20,7 @@
 
 ## 更新
 
-程序启动时会读本仓库的 Releases 最新版本号，界面上出现提示条即可跳转下载；侧栏版本号右边的「检查更新」可以手动查一次。
+程序启动时会先读官网 `http://8.134.108.189/api/latest`（官网不通再回落本仓库 Releases），界面上出现提示条即可一键跳到**官网下载**；侧栏版本号右边的「检查更新」可以手动查一次。
 
 ## 反馈
 
@@ -33,17 +35,17 @@
 - **禁止换皮、套壳、改名后再作为同类产品分发或销售**，也禁止用它做本程序的竞争产品 —— 换了界面、换了技术栈、从桌面搬到网页或手机、免费提供，都算竞争；
 - 二次分发必须原样带上授权条款和 `Required Notice` 声明。
 
-**唯一官方渠道就是这个仓库的 Release。** 其它站点、网盘、群里转发的安装包都不是官方发布的，请勿使用。
+**官方渠道只有两个：官网 <http://8.134.108.189/> 和本仓库的 Release。** 其它站点、网盘、群里转发的安装包都不是官方发布的，请勿使用。
 
 ## 怎么确认拿到的是官方包
 
-官方 Release 里公布了安装包的 SHA-256，下载后自己算一遍对一下：
+官网接口 `http://8.134.108.189/api/latest` 和这里的 Release 都公布了安装包的 SHA-256，下载后自己算一遍对一下：
 
 ```powershell
-Get-FileHash .\DouyinSpark_Setup_v1.0.13.exe -Algorithm SHA256
+Get-FileHash .\DouyinSpark_Setup_v1.0.14.exe -Algorithm SHA256
 ```
 
-（v1.0.13 的 SHA-256：`56aa1cf2120ad4f3ef5d2c01ffae2ff793bcaa7c77332c4cbd81783e636c508b`）
+（v1.0.14 的 SHA-256：`b92d3fb5bb735eca58c1bf738a6001b6c84a565aa582697c8957dcc6d87eb8e9`）
 
 哈希对不上，说明包被人改过，别装。
 
