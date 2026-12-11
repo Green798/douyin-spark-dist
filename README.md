@@ -46,10 +46,10 @@
 官网接口 `http://8.134.108.189/api/latest` 和这里的 Release 都公布了安装包的 SHA-256，下载后自己算一遍对一下：
 
 ```powershell
-Get-FileHash .\DouyinSpark_Setup_v1.1.3.exe -Algorithm SHA256
+Get-FileHash .\DouyinSpark_Setup_v1.1.4.exe -Algorithm SHA256
 ```
 
-（v1.1.3 的 SHA-256：`D9C594DC9BDFCBAAFF179579ECC26C159AFA31B67BDA44FD1EBD94E78CE6CB29`）
+（v1.1.4 的 SHA-256：`0C4CB14E52504BDB7BDD31F404B4E5C6723061ACECD1D411E8DFCB9C79E165E2`）
 
 哈希对不上，说明包被人改过，别装。
 
